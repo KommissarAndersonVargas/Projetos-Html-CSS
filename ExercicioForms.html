@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercícios Forms</title>
+</head>
+<body>
+    <h1>Exercícios de Formulários</h1>
+    <form>
+        <fieldset>
+            <legend>Dados pessoais</legend>
+            <br>
+
+            <label for="name">Nome</label>
+            <input type="text" id="name" name="nome">
+            <br>
+            <br>
+
+            <label for="email">Email</label>
+            <input type="text" id="email" name="email">
+            <br>
+            <br>
+
+            
+            <input type="checkbox" value="receberEmail" name="emailOption" id="reciveMail">
+            <label for="reciveMail">Quero receber e-mail</label>
+            <br>
+            <br>
+
+            <label for="userPassword">Senha</label>
+            <input type="password" name="senha" id="userPassword">
+        </fieldset>
+        <fieldset>
+            <legend>Informações Adicionais</legend>
+            <input type="radio" value="CLT" name="contrato" id="clt">
+            <label for="clt" >CLT</label>
+            <input type="radio" value="PJ" name="contrato" id="pj">
+            <label for="pj">Pessoa Jurídica</label>
+        </fieldset>
+        <br>
+        <br>
+        <br>
+
+        <input value="Cadastrar" type="submit" name="casdastrar">
+    </form>
+</body>
+</html>
